@@ -1,0 +1,6 @@
+{
+  "name": "QuestionCraft",
+  "description": "Generate multiple-choice questions, coding challenges, short-answer prompts, and complete answer keys from any topic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
